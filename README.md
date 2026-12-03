@@ -1,6 +1,6 @@
 Exp: 1 Cloud-account-set-up-and-services
-Name: Kanishka S
-Register No: 212225040169
+Name: Sakthipriya R
+Register No: 212225220088
 Aim:
 To create an cloud account in AWS and to explore all of its services.
 
